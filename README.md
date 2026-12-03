@@ -1,7 +1,7 @@
 # Ex No: 04 - Design and Implementation of D Latch using Synopsys EDA Tools
 
 ## Aim
-The aim is to design, implement, and analyze a D Latch using Synopsys EDA tools, ensuring accurate sequential logic operation through waveform analysis and performance verification.
+The aim is to design, implement, and analyze a D Latch using Synopsys EDA tools, ensuring accurate sequential logic operation through waveform analysis and performance verification. 
 
 ## Tools Required
 
